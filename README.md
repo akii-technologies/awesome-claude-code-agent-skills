@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,7 +13,7 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 32 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 34 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
@@ -21,7 +21,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
 - Planning and Coding Workflow - 12 skills that make agents plan, write less code and review their work
-- Design and Frontend - 7 skills for interfaces that look designed, not generated
+- Design and Frontend - 9 skills for interfaces that look designed, not generated
 - Research, Memory and Writing - 6 skills for research, codebase maps, memory and clean prose
 - Video and Security - 4 skills for programmatic video and authorised bug hunting
 
@@ -67,6 +67,8 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Draws editorial diagrams as one self-contained HTML and SVG file in your brand style |
 | [Stitch Skills](https://github.com/google-labs-code/stitch-skills) | Google Stitch agent skills for generating designs and converting them to React and React Native code |
 | [pixelcore](https://github.com/xikhar/pixelcore) | MIT Agent Skill for lit, layered pixel art games, films and loops, with a bundled WebGL2 engine and headless Node tools |
+| [Icon Design](https://github.com/Jaksenc/icon-design) | MIT skill for Claude Code, Codex and Cursor that matches your app icons or draws a crisp custom SVG set from scratch |
+| [Archify](https://github.com/tt-a1i/archify) | Free Apache-2.0 skill that turns an idea, plan or codebase into an interactive diagram or one-page answer for Claude Code, Codex and Cursor |
 
 ---
 
